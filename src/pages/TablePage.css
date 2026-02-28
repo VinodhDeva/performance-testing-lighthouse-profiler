@@ -1,0 +1,82 @@
+.table-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.table-section,
+.form-section {
+  margin-bottom: 3rem;
+}
+
+.table-section h1,
+.form-section h2 {
+  color: #213547;
+  margin-bottom: 0.5rem;
+}
+
+.section-description {
+  color: #646cff;
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+}
+
+/* Loading and error states */
+.loading-state,
+.error-state {
+  padding: 2rem;
+  text-align: center;
+  border-radius: 8px;
+  margin: 1rem 0;
+}
+
+.loading-state {
+  background-color: #f0f0f0;
+  color: #646cff;
+}
+
+.error-state {
+  background-color: #fee;
+  color: #c33;
+  border: 1px solid #fcc;
+}
+
+.loading-state p,
+.error-state p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+/* Table container */
+.table-container {
+  overflow-x: auto;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+}
+
+/* Form container */
+.form-container {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  max-width: 600px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .table-page {
+    padding: 1rem;
+  }
+
+  .table-container,
+  .form-container {
+    padding: 1rem;
+  }
+
+  .section-description {
+    font-size: 0.9rem;
+  }
+}

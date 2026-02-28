@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "email": "alice.johnson@example.com",
+    "age": 28,
+    "active": true,
+    "department": "Engineering",
+    "joinDate": "2022-03-15",
+    "salary": 95000,
+    "performance": 92,
+    "location": "San Francisco"
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "email": "bob.smith@example.com",
+    "age": 35,
+    "active": true,
+    "department": "Marketing",
+    "joinDate": "2021-07-22",
+    "salary": 78000,
+    "performance": 85,
+    "location": "New York"
+  },
+  {
+    "id": 3,
+    "name": "Carol Davis",
+    "email": "carol.davis@example.com",
+    "age": 42,
+    "active": false,
+    "department": "Sales",
+    "joinDate": "2019-11-08",
+    "salary": 82000,
+    "performance": 78,
+    "location": "Chicago"
+  },
+  {
+    "id": 4,
+    "name": "David Wilson",
+    "email": "david.wilson@example.com",
+    "age": 31,
+    "active": true,
+    "department": "Engineering",
+    "joinDate": "2023-01-10",
+    "salary": 102000,
+    "performance": 88,
+    "location": "Austin"
+  },
+  {
+    "id": 5,
+    "name": "Emma Brown",
+    "email": "emma.brown@example.com",
+    "age": 26,
+    "active": true,
+    "department": "Design",
+    "joinDate": "2023-05-20",
+    "salary": 72000,
+    "performance": 94,
+    "location": "Seattle"
+  },
+  {
+    "id": 6,
+    "name": "Frank Martinez",
+    "email": "frank.martinez@example.com",
+    "age": 45,
+    "active": true,
+    "department": "Operations",
+    "joinDate": "2018-09-14",
+    "salary": 88000,
+    "performance": 81,
+    "location": "Denver"
+  },
+  {
+    "id": 7,
+    "name": "Grace Lee",
+    "email": "grace.lee@example.com",
+    "age": 29,
+    "active": true,
+    "department": "Engineering",
+    "joinDate": "2022-08-03",
+    "salary": 98000,
+    "performance": 90,
+    "location": "San Francisco"
+  },
+  {
+    "id": 8,
+    "name": "Henry Taylor",
+    "email": "henry.taylor@example.com",
+    "age": 38,
+    "active": false,
+    "department": "Finance",
+    "joinDate": "2020-02-17",
+    "salary": 91000,
+    "performance": 76,
+    "location": "Boston"
+  },
+  {
+    "id": 9,
+    "name": "Iris Anderson",
+    "email": "iris.anderson@example.com",
+    "age": 33,
+    "active": true,
+    "department": "Marketing",
+    "joinDate": "2021-12-05",
+    "salary": 79000,
+    "performance": 87,
+    "location": "Los Angeles"
+  },
+  {
+    "id": 10,
+    "name": "Jack Thompson",
+    "email": "jack.thompson@example.com",
+    "age": 27,
+    "active": true,
+    "department": "Sales",
+    "joinDate": "2023-03-28",
+    "salary": 75000,
+    "performance": 83,
+    "location": "Miami"
+  }
+]
